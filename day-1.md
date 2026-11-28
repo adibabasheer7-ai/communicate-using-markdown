@@ -7,3 +7,9 @@
 - [ ] Convert my first blog post
 
 ## Review
+
+Convert an image or video from one format to another
+
+```bash
+ffmpeg -i input.mp4 -vf "negate" output.mp4
+```
